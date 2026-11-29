@@ -1,16 +1,19 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "lorna-one",
-  "owner": { "name": "Lorna", "url": "https://lorna.one" },
+  "owner": {
+    "name": "Lorna",
+    "url": "https://lorna.one"
+  },
   "metadata": {
     "description": "Lorna: an advocate in your corner. One plugin per situation.",
     "version": "0.1.0"
   },
   "plugins": [
     {
-      "name": "lorna-one-work",
-      "source": "./plugins/lorna-one-work",
-      "description": "Workplace problems and disputes: keeps the file, watches the clock, drafts your push-back.",
+      "name": "lorna-one",
+      "source": "./plugins/lorna-one",
+      "description": "Reads the paper you received, keeps the dates printed on it, drafts your reply. Not a lawyer.",
       "category": "productivity"
     }
   ]
