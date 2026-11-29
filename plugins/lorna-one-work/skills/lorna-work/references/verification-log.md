@@ -16,6 +16,9 @@ when. Re-check after any amendment and at least every six months.
 | Unreasonable refusal of a support person at dismissal discussions is a factor                                     | Confirmed; not a general right | Fair Work Act s 387(d)                                   | 2026-11-29 |
 | Employee record copy: 3 business days at the workplace, 14 days by post                                           | Confirmed                      | Fair Work Regulations 2009 regs 3.42-3.43                | 2026-11-29 |
 
+Pages on lorna.one built from these rows: `apps/site/src/guides.ts`. A row changing
+means the matching page changes the same day.
+
 ## Not verified yet (kept as "(verify)" in the map)
 
 - High income threshold figure. The Act sets it by indexation; the regulator pages
