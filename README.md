@@ -6,7 +6,7 @@ you draft your reply. She is not a lawyer and does not give legal advice.
 <https://lorna.one>
 
 ```
-/plugin marketplace add drksci/lorna-one-plugins
+/plugin marketplace add lorna-one/lorna-one-plugins
 /plugin install lorna-one@lorna-one
 ```
 

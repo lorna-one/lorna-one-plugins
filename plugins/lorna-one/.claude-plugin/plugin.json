@@ -10,5 +10,5 @@
   "homepage": "https://lorna.one",
   "keywords": ["advocacy", "letters", "deadlines", "case-file"],
   "license": "Apache-2.0",
-  "repository": "https://github.com/drksci/lorna-one-plugins"
+  "repository": "https://github.com/lorna-one/lorna-one-plugins"
 }
