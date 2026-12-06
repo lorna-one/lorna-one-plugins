@@ -53,6 +53,9 @@ overrides anything below.
    the 13-week point for asking for a review as a reason not to leave it, with its source.
 6. **Ask in writing (if they want to).** Draft in their voice: short, polite, firm.
    Ask for the explanation, the records, a review, payment during review. They send it.
+   For a review on the official form (SS351), list its questions with their answers from
+   what they told you, leave out anything they did not give, and hand them the fill link
+   from `references/official-forms.md`. They tick, sign and lodge it.
 7. **Hand over** early to a welfare rights centre, community legal centre or Legal Aid:
    any debt, any cancellation, any mention of fraud or prosecution, the Tribunal.
 
