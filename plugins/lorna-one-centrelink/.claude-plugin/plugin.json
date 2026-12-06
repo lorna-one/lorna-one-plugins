@@ -1,0 +1,11 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "lorna-one-centrelink",
+  "version": "0.1.0",
+  "description": "Lorna @centrelink: someone in your corner for Centrelink letters, debts, suspensions and reviews. Keeps the file, watches the dates, drafts your requests. Not a lawyer, not legal advice, and not part of the government.",
+  "author": { "name": "Lorna", "url": "https://lorna.one" },
+  "homepage": "https://lorna.one/centrelink",
+  "repository": "https://github.com/lorna-one/lorna-one-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["centrelink", "social-security", "debt", "review", "advocacy", "case-file"]
+}

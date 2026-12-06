@@ -11,6 +11,12 @@
   },
   "plugins": [
     {
+      "name": "lorna-one-centrelink",
+      "source": "./plugins/lorna-one-centrelink",
+      "description": "Centrelink letters, debts, suspensions and reviews: keeps the file, watches the dates, drafts your requests. Not part of the government.",
+      "category": "productivity"
+    },
+    {
       "name": "lorna-one",
       "source": "./plugins/lorna-one",
       "description": "Reads the paper you received, keeps the dates printed on it, drafts your reply. Not a lawyer.",
